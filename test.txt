@@ -1,3 +1,2 @@
-Merhaba Git, bu benim ilk projem!
-
-neler oluyor hayatta
+Merhaba Git!
+Neler oluyor hayatta!?
