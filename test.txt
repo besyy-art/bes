@@ -1,2 +1,3 @@
 Merhaba Git, bu benim ilk projem!
-giti çözüyoruz ya
+
+neler oluyor hayatta
